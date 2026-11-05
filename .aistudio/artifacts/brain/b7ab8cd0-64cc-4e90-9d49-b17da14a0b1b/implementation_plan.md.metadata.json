@@ -1,0 +1,6 @@
+{
+  "summary": "Implementation plan for the Interactive Fortnite Map Overlay component on the DashboardPage, including pre-defined competitive POIs and custom click-to-drop pins, tactical metadata configuration (priority tier, game mode, chest count, contested risk, loot notes), zoom/pan with tactical grid overlay, battle bus route trajectory preview tool, and clipboard export.",
+  "updatedAt": "2026-11-05T10:02:21.524192123Z",
+  "requestFeedback": true,
+  "userFacing": true
+}

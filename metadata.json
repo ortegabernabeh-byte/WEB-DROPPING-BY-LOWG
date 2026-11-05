@@ -1,0 +1,6 @@
+{
+  "name": "Dropping by Lowg | World's #1 Dropmap Maker",
+  "description": "Dropping by Lowg - World's #1 Dropmap Maker for competitive Fortnite",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
